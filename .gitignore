@@ -1,0 +1,27 @@
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Thumbnails
+# =========================
+._*
+Thumbs.db
+ehthumbs.db
+Icon?
+
+# Application-specific files
+# =========================
+.AppleDouble
+.LSOverride
+Icon\r
+.DocumentRevisions-V100
+.fseventsd
+
+# Temporary/Backup files
+# =========================
+*~
+*.swp
+*.swo
+*.pyc
